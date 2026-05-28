@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traduire « ON » — CPGE Anglais</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f5f2eb;--bg2:#edeae0;--ink:#1a1814;--ink2:#4a4640;--ink3:#8a8480;
+    --accent:#c8411a;--accent2:#e8631e;--gold:#b8890a;--green:#2a7a4a;
+    --blue:#1a4a8a;--purple:#6a3a8a;--teal:#1a7a6a;--orange:#c87010;
+    --card:#faf8f4;--border:#d8d4ca;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;line-height:1.65}
+
+  nav{background:var(--ink);padding:0 2rem;display:flex;align-items:center;gap:2rem;height:52px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav .logo{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--accent2);white-space:nowrap}
+  nav .nav-links{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+  nav .nav-links::-webkit-scrollbar{display:none}
+  nav a.nav-link{color:#c8c4bc;text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:0 .9rem;height:52px;display:flex;align-items:center;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap}
+  nav a.nav-link:hover{color:#fff;border-bottom-color:var(--accent2)}
+  nav a.nav-link.active{color:var(--accent2);border-bottom-color:var(--accent2)}
+
+  .hero{background:var(--ink);color:#f5f2eb;padding:4rem 2rem 3rem;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(200,65,26,.04) 40px,rgba(200,65,26,.04) 41px)}
+  .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.5rem;position:relative}
+  .hero h1 em{font-style:italic;color:var(--accent2)}
+  .hero p{max-width:650px;margin:0 auto;color:#a8a49c;font-size:.95rem;position:relative}
+  .hero .tag{display:inline-block;background:var(--accent);color:#fff;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .7rem;border-radius:2px;margin-bottom:1rem;position:relative}
+
+  .progress-bar{background:var(--bg2);padding:1rem 2rem;display:flex;align-items:center;gap:1rem;border-bottom:1px solid var(--border);font-size:.8rem;color:var(--ink3)}
+  .progress-track{flex:1;height:6px;background:var(--border);border-radius:3px;overflow:hidden}
+  .progress-fill{height:100%;background:var(--accent);border-radius:3px;transition:width .5s ease;width:0%}
+  .progress-label{font-weight:600;color:var(--accent);min-width:3rem;text-align:right}
+
+  .container{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+
+  .module-tabs{display:flex;gap:.5rem;margin-bottom:2rem;flex-wrap:wrap}
+  .module-tab{padding:.5rem 1.1rem;border:2px solid var(--border);background:var(--card);border-radius:4px;font-size:.81rem;font-weight:600;cursor:pointer;color:var(--ink2);transition:all .2s}
+  .module-tab:hover{border-color:var(--accent);color:var(--accent)}
+  .module-tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .module-panel{display:none}
+  .module-panel.active{display:block;animation:fadeIn .3s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+  .section-header{margin-bottom:1.5rem}
+  .section-header .eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+  .section-header h2{font-family:'DM Serif Display',serif;font-size:1.8rem;line-height:1.2}
+  .section-header p{color:var(--ink2);margin-top:.5rem;font-size:.93rem}
+
+  .explain-card{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:6px;padding:1.4rem 1.6rem;margin-bottom:1.2rem}
+  .explain-card.blue{border-left-color:var(--blue)}
+  .explain-card.green{border-left-color:var(--green)}
+  .explain-card.purple{border-left-color:var(--purple)}
+  .explain-card.orange{border-left-color:var(--orange)}
+  .explain-card.teal{border-left-color:var(--teal)}
+  .explain-card h3{font-family:'DM Serif Display',serif;font-size:1.15rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem}
+  .num{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75rem;font-family:'DM Sans',sans-serif;font-weight:700;flex-shrink:0;color:#fff}
+  .num.red{background:var(--accent)}.num.blue{background:var(--blue)}.num.green{background:var(--green)}.num.purple{background:var(--purple)}.num.teal{background:var(--teal)}.num.orange{background:var(--orange)}
+  .explain-card p{color:var(--ink2);font-size:.92rem;margin-top:.4rem}
+  .explain-card .ex{margin-top:.8rem;font-size:.91rem;color:var(--ink2);line-height:1.95}
+  .explain-card .ex em{color:var(--ink3);font-style:italic}
+  .explain-card .ex strong{color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:.87rem}
+
+  /* BIG COMPARISON TABLE */
+  .on-table{width:100%;border-collapse:collapse;margin:1.2rem 0 1.8rem;font-size:.84rem}
+  .on-table th{padding:.7rem 1rem;text-align:left;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+  .on-table th:nth-child(1){background:var(--blue);color:#fff;width:20%}
+  .on-table th:nth-child(2){background:var(--ink3);color:#fff;width:30%}
+  .on-table th:nth-child(3){background:var(--accent);color:#fff;width:25%}
+  .on-table th:nth-child(4){background:var(--green);color:#fff;width:25%}
+  .on-table td{padding:.85rem 1rem;border-bottom:1px solid var(--border);vertical-align:middle}
+  .on-table tr:last-child td{border-bottom:none}
+  .on-table td:nth-child(1){background:#eef4ff;font-weight:700;color:var(--blue);font-size:.82rem;text-align:center}
+  .on-table td:nth-child(2){background:var(--bg2);font-style:italic;color:var(--ink2);font-size:.85rem}
+  .on-table td:nth-child(3){background:#fff5f0;font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--accent);font-weight:600}
+  .on-table td:nth-child(4){background:#f0fff8;font-style:italic;color:var(--green);font-size:.83rem}
+
+  /* MINI DECISION TREE */
+  .decision-tree{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.4rem;margin:1.2rem 0 1.8rem}
+  .dt-q{font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.5rem}
+  .dt-branches{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:.6rem}
+  .dt-branch{padding:.7rem 1rem;border-radius:6px;font-size:.84rem}
+  .dt-branch.yes{background:#f0fff8;border:1px solid var(--green);color:var(--green)}
+  .dt-branch.no{background:#fff5f0;border:1px solid var(--accent);color:var(--accent)}
+  .dt-branch .dt-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.3rem}
+  .dt-branch em{font-style:italic;font-size:.82rem;color:var(--ink3);display:block;margin-top:.3rem}
+
+  .tip-box{background:#fffbf0;border:1px solid #e8d080;border-left:4px solid var(--gold);border-radius:6px;padding:1rem 1.3rem;margin:1rem 0 1.5rem;font-size:.88rem;color:#5a4a10;display:flex;gap:.7rem;align-items:flex-start}
+  .warn-box{background:#fff5f0;border:1px solid #f0b090;border-left:4px solid var(--accent);border-radius:6px;padding:1rem 1.3rem;margin:1rem 0 1.5rem;font-size:.88rem;color:#5a2010;display:flex;gap:.7rem}
+  .tip-icon{font-size:1.1rem;flex-shrink:0;margin-top:.1rem}
+
+  h3.synth-title{font-family:'DM Serif Display',serif;font-size:1.2rem;margin:1.5rem 0 .8rem;color:var(--blue)}
+
+  .synth-table{width:100%;border-collapse:collapse;margin:1rem 0 2rem;font-size:.84rem}
+  .synth-table th{background:var(--blue);color:#fff;padding:.65rem 1rem;text-align:left;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+  .synth-table td{padding:.75rem 1rem;border-bottom:1px solid var(--border);background:var(--card);vertical-align:middle}
+  .synth-table tr:last-child td{border-bottom:none}
+  .synth-table .ftag{font-family:'JetBrains Mono',monospace;font-size:.76rem;background:var(--bg2);color:var(--blue);font-weight:600;padding:.15rem .5rem;border-radius:3px;white-space:nowrap}
+  .synth-table em{color:var(--ink3);font-style:italic;font-size:.82rem}
+
+  .exercise-block{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-bottom:2rem}
+  .exercise-header{background:var(--bg2);border-bottom:1px solid var(--border);padding:.9rem 1.4rem;display:flex;align-items:center;gap:.8rem}
+  .exercise-header .step-badge{background:var(--ink);color:#f5f2eb;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .65rem;border-radius:3px}
+  .exercise-header h4{font-size:.9rem;font-weight:600}
+  .exercise-body{padding:1.4rem}
+
+  .quiz-item{margin-bottom:1.4rem;padding-bottom:1.4rem;border-bottom:1px solid var(--border)}
+  .quiz-item:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+  .quiz-item .q-num{font-size:.72rem;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;margin-bottom:.3rem}
+  .quiz-item .q-text{font-size:.92rem;color:var(--ink);margin-bottom:.5rem;line-height:1.5}
+  .quiz-item .q-hint{font-size:.78rem;color:var(--ink3);font-style:italic;margin-bottom:.6rem}
+
+  .mcq-options{display:flex;flex-direction:column;gap:.4rem;margin-bottom:.5rem}
+  .mcq-opt{display:flex;align-items:center;gap:.6rem;padding:.5rem .9rem;border:2px solid var(--border);border-radius:4px;cursor:pointer;transition:all .2s;font-size:.88rem;color:var(--ink2);background:var(--bg)}
+  .mcq-opt:hover{border-color:var(--accent);color:var(--ink);background:#fff}
+  .mcq-opt.selected{border-color:var(--accent);background:#fff5f2;color:var(--accent)}
+  .mcq-opt.correct{border-color:var(--green);background:#f0fff4;color:var(--green)}
+  .mcq-opt.incorrect{border-color:#c0392b;background:#fff5f5;color:#c0392b}
+
+  .blank-input{font-family:'JetBrains Mono',monospace;font-size:.88rem;border:2px solid var(--border);background:var(--bg);border-radius:4px;padding:.3rem .6rem;min-width:240px;color:var(--ink);outline:none;transition:border-color .2s}
+  .blank-input:focus{border-color:var(--accent)}
+  .blank-input.correct{border-color:var(--green);background:#f0fff4}
+  .blank-input.incorrect{border-color:#c0392b;background:#fff5f5}
+
+  .theme-input{width:100%;border:2px solid var(--border);border-radius:4px;padding:.6rem .8rem;font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--ink);background:var(--bg);resize:vertical;min-height:56px;outline:none;transition:border-color .2s;line-height:1.5}
+  .theme-input:focus{border-color:var(--accent)}
+
+  .feedback{margin-top:.5rem;font-size:.82rem;padding:.4rem .8rem;border-radius:4px;display:none}
+  .feedback.show{display:block}
+  .feedback.ok{background:#f0fff4;color:#2a7a4a;border-left:3px solid var(--green)}
+  .feedback.ko{background:#fff5f5;color:#c0392b;border-left:3px solid #c0392b}
+  .feedback .al{font-weight:600}
+
+  .btn{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.3rem;border-radius:4px;font-size:.84rem;font-weight:600;cursor:pointer;border:none;transition:all .2s}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent2)}
+  .btn-ghost{background:transparent;border:2px solid var(--border);color:var(--ink2)}
+  .btn-ghost:hover{border-color:var(--ink2);color:var(--ink)}
+  .btn-group{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+
+  .score-block{text-align:center;padding:1.5rem;border-top:1px solid var(--border);display:none}
+  .score-block.show{display:block}
+  .score-number{font-family:'DM Serif Display',serif;font-size:3rem;color:var(--accent);line-height:1}
+  .score-label{font-size:.85rem;color:var(--ink3);margin-top:.3rem}
+  .score-msg{font-size:.92rem;font-weight:600;margin-top:.5rem}
+
+  .divider{border:none;border-top:2px solid var(--border);margin:2.5rem 0}
+  .module-nav{display:flex;justify-content:space-between;margin-top:2.5rem;gap:1rem}
+
+  @media(max-width:600px){
+    .container{padding:1.5rem 1rem 3rem}.hero{padding:2.5rem 1.2rem 2rem}
+    .on-table{font-size:.74rem}.on-table td,.on-table th{padding:.5rem .5rem}
+    .dt-branches{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">CPGE Anglais</div>
+  <div class="nav-links">
+    <a href="#" class="nav-link active" onclick="showMod('principe',this)">Le principe</a>
+    <a href="#" class="nav-link" onclick="showMod('solutions',this)">Les 5 solutions</a>
+    <a href="#" class="nav-link" onclick="showMod('choisir',this)">Comment choisir</a>
+    <a href="#" class="nav-link" onclick="showMod('pratique',this)">Pratique</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="tag">Syntaxe & Structure</div>
+  <h1>Traduire <em>« ON »</em> en anglais</h1>
+  <p>Le « on » français est un vrai piège de traduction. Il n'a pas d'équivalent unique en anglais — il faut identifier ce qu'il désigne avant de choisir la bonne structure.</p>
+</div>
+
+<div class="progress-bar">
+  <span>Progression globale</span>
+  <div class="progress-track"><div class="progress-fill" id="globalProgress"></div></div>
+  <span class="progress-label" id="progressLabel">0%</span>
+</div>
+
+<div class="container">
+
+  <div class="module-tabs">
+    <button class="module-tab active" onclick="showMod('principe',this)">① Le principe</button>
+    <button class="module-tab" onclick="showMod('solutions',this)">② Les 5 solutions</button>
+    <button class="module-tab" onclick="showMod('choisir',this)">③ Comment choisir</button>
+    <button class="module-tab" onclick="showMod('pratique',this)">④ Pratique</button>
+  </div>
+
+  <!-- ═══ MODULE 1 — LE PRINCIPE ═══════════════════════════════ -->
+  <div id="mod-principe" class="module-panel active">
+    <div class="section-header">
+      <div class="eyebrow">Module 1 — Avant tout</div>
+      <h2>Pourquoi « on » est un piège</h2>
+      <p>En français, « on » peut désigner des réalités très différentes. Ce n'est pas le même mot selon les contextes — et chaque contexte a sa traduction anglaise.</p>
+    </div>
+
+    <div class="explain-card">
+      <h3><span class="num red">!</span> Le problème : un seul mot pour cinq réalités</h3>
+      <p>En français, « on » peut signifier : nous, quelqu'un, les gens en général, tout le monde, ou personne en particulier. L'anglais n'a pas de mot fourre-tout équivalent.</p>
+      <div class="ex">
+        <em>« On y va ! »</em> → <strong>WE</strong> are going! (= nous)<br>
+        <em>« On m'a dit que… »</em> → <strong>Someone</strong> told me that… (= quelqu'un)<br>
+        <em>« On sait que la Terre est ronde. »</em> → <strong>We / People / Everyone</strong> know(s)… (= tout le monde)<br>
+        <em>« On parle anglais ici. »</em> → English <strong>is spoken</strong> here. (= passif impersonnel)<br>
+        <em>« On dit que… »</em> → <strong>It is said that…</strong> (= formule impersonnelle)
+      </div>
+    </div>
+
+    <div class="explain-card blue">
+      <h3><span class="num blue">1</span> La méthode : identifier le « on » avant de traduire</h3>
+      <p>Avant de traduire, pose-toi une seule question : <strong>le « on » désigne qui exactement ?</strong></p>
+      <div class="ex">
+        Est-ce <strong>nous</strong> (un groupe identifié) ? → <strong>WE</strong><br>
+        Est-ce <strong>quelqu'un</strong> (personne précise mais non nommée) ? → <strong>SOMEONE / THEY</strong><br>
+        Est-ce <strong>les gens en général / tout le monde</strong> ? → <strong>PEOPLE / ONE / YOU</strong><br>
+        Est-ce <strong>impersonnel</strong> (résultat, règle, constat) ? → <strong>Passif ou IT IS + pp</strong>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <span class="tip-icon">💡</span>
+      <div><strong>Le test en 3 secondes :</strong> Remplace « on » par « nous », puis par « quelqu'un », puis par « les gens ». La version qui tient la mieux dans le contexte indique la bonne traduction.<br><br>
+      <em>« On est en retard. »</em> → « Nous sommes en retard. » ✅ → <strong>We are late.</strong></div>
+    </div>
+
+    <hr class="divider">
+    <div class="section-header"><div class="eyebrow">Exercices · Module 1</div><h2>Let's practise!</h2></div>
+
+    <div class="exercise-block">
+      <div class="exercise-header"><span class="step-badge">Formation</span><h4>Identifier ce que « on » désigne</h4></div>
+      <div class="exercise-body">
+        <div id="ex-principe-formation"></div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="checkFormation('principe')">Vérifier</button>
+          <button class="btn btn-ghost" onclick="resetFormation('principe')">Recommencer</button>
+        </div>
+        <div class="score-block" id="score-principe-formation"></div>
+      </div>
+    </div>
+
+    <div class="module-nav">
+      <span></span>
+      <button class="btn btn-primary" onclick="showMod('solutions',document.querySelectorAll('.module-tab')[1])">Suivant : Les 5 solutions →</button>
+    </div>
+  </div>
+
+  <!-- ═══ MODULE 2 — LES 5 SOLUTIONS ═══════════════════════════ -->
+  <div id="mod-solutions" class="module-panel">
+    <div class="section-header">
+      <div class="eyebrow">Module 2 — Les outils</div>
+      <h2>Les 5 solutions pour traduire « on »</h2>
+      <p>Cinq structures anglaises couvrent tous les cas. Les connaître toutes est indispensable pour ne jamais être bloqué.</p>
+    </div>
+
+    <!-- Solution 1 : WE -->
+    <div class="explain-card blue">
+      <h3><span class="num blue">1</span> WE — quand « on » = nous</h3>
+      <p>C'est le cas le plus facile et le plus fréquent à l'oral. « On » désigne un groupe identifié qui inclut le locuteur.</p>
+      <div class="ex">
+        <em>« On y va ! »</em> → <strong>We are going!</strong><br>
+        <em>« On a décidé d'annuler la réunion. »</em> → <strong>We have decided to cancel the meeting.</strong><br>
+        <em>« On cherche à comprendre ce phénomène. »</em> → <strong>We are trying to understand this phenomenon.</strong><br>
+        <em>« Ici, on mange à 13h. »</em> → <strong>Here, we have lunch at 1 pm.</strong>
+      </div>
+    </div>
+
+    <!-- Solution 2 : SOMEONE / THEY -->
+    <div class="explain-card green">
+      <h3><span class="num green">2</span> SOMEONE / THEY — quand « on » = quelqu'un</h3>
+      <p>Une personne précise mais non identifiée a fait quelque chose. <strong>SOMEONE</strong> si c'est singulier et indéfini ; <strong>THEY</strong> si c'est un groupe vague ou des autorités.</p>
+      <div class="ex">
+        <em>« On m'a volé mon vélo. »</em> → <strong>Someone has stolen my bike.</strong><br>
+        <em>« On lui a dit d'attendre. »</em> → <strong>Someone / They told him to wait.</strong><br>
+        <em>« On a cambriolé la banque hier soir. »</em> → <strong>Someone robbed the bank last night.</strong><br>
+        <em>« On nous a demandé de partir. »</em> → <strong>They asked us to leave.</strong>
+      </div>
+    </div>
+
+    <!-- Solution 3 : PEOPLE / EVERYONE / YOU -->
+    <div class="explain-card purple">
+      <h3><span class="num purple">3</span> PEOPLE / EVERYONE / YOU — quand « on » = les gens en général</h3>
+      <p>« On » désigne l'humanité, les gens en général, ou le lecteur/l'interlocuteur pris comme exemple représentatif.</p>
+      <div class="ex">
+        <em>« On sait que le changement climatique existe. »</em> → <strong>People / Everyone knows that climate change is real.</strong><br>
+        <em>« On dit souvent que l'argent ne fait pas le bonheur. »</em> → <strong>People often say that money cannot buy happiness.</strong><br>
+        <em>« On trouve facilement du travail dans ce secteur. »</em> → <strong>You can easily find a job in this sector.</strong><br>
+        <em>« On ne peut pas tout savoir. »</em> → <strong>You can't know everything. / Nobody can know everything.</strong>
+      </div>
+    </div>
+
+    <!-- Solution 4 : ONE -->
+    <div class="explain-card orange">
+      <h3><span class="num orange">4</span> ONE — registre formel, soutenu</h3>
+      <p><strong>ONE</strong> est l'équivalent soutenu de YOU impersonnel. Peu utilisé à l'oral, mais courant dans les essais académiques et les textes formels. À connaître pour la réception (lecture) autant que la production.</p>
+      <div class="ex">
+        <em>« On ne peut pas tout prévoir. »</em> → <strong>One cannot predict everything.</strong><br>
+        <em>« On comprend aisément que… »</em> → <strong>One can easily understand that…</strong><br>
+        <em>« On pourrait arguer que… »</em> → <strong>One could argue that…</strong><br>
+        <em>« On doit tenir compte des contraintes budgétaires. »</em> → <strong>One must take budgetary constraints into account.</strong>
+      </div>
+    </div>
+
+    <!-- Solution 5 : PASSIF -->
+    <div class="explain-card">
+      <h3><span class="num red">5</span> Le PASSIF — quand « on » est impersonnel</h3>
+      <p>Quand « on » introduit un constat, une règle, une habitude, une information sans auteur identifiable, la meilleure traduction est souvent la voix passive ou une formule impersonnelle avec IT.</p>
+      <div class="ex">
+        <strong>Passif simple :</strong><br>
+        <em>« On parle anglais ici. »</em> → <strong>English is spoken here.</strong><br>
+        <em>« On les a vus en ville. »</em> → <strong>They were seen in town.</strong><br>
+        <em>« On interdit de fumer. »</em> → <strong>Smoking is forbidden.</strong><br><br>
+        <strong>Formules avec IT :</strong><br>
+        <em>« On dit que… »</em> → <strong>It is said that…</strong><br>
+        <em>« On pense que… »</em> → <strong>It is thought that… / It is believed that…</strong><br>
+        <em>« On sait que… »</em> → <strong>It is known that…</strong><br>
+        <em>« On s'attend à ce que… »</em> → <strong>It is expected that…</strong><br>
+        <em>« On estime que… »</em> → <strong>It is estimated that…</strong>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <span class="tip-icon">💡</span>
+      <div><strong>IT IS SAID / BELIEVED / KNOWN — la structure journalistique :</strong><br>
+      Ces formules permettent de rapporter une opinion ou une information sans citer de source. Très fréquentes dans la presse, les essais, les introductions d'articles académiques.<br><br>
+      <em>It is widely believed that social media is damaging democracy.</em><br>
+      <em>It is estimated that 800 million people are at risk.</em></div>
+    </div>
+
+    <h3 class="synth-title">📋 Tableau de synthèse — Les 5 solutions</h3>
+    <table class="on-table">
+      <tr><th>Solution</th><th>Exemple français</th><th>Traduction</th><th>Exemple complet</th></tr>
+      <tr><td>WE</td><td>« On y va ! » (= nous)</td><td>We are going!</td><td>We have decided to cancel the meeting.</td></tr>
+      <tr><td>SOMEONE / THEY</td><td>« On m'a dit… » (= quelqu'un)</td><td>Someone told me…</td><td>They asked us to leave.</td></tr>
+      <tr><td>PEOPLE / YOU</td><td>« On dit que… » (= les gens)</td><td>People say that…</td><td>You can easily find a job here.</td></tr>
+      <tr><td>ONE</td><td>« On ne peut pas… » (soutenu)</td><td>One cannot…</td><td>One could argue that this is inevitable.</td></tr>
+      <tr><td>PASSIF / IT IS</td><td>« On parle anglais. » (impersonnel)</td><td>English is spoken.</td><td>It is believed that the situation is improving.</td></tr>
+    </table>
+
+    <hr class="divider">
+    <div class="section-header"><div class="eyebrow">Exercices · Module 2</div><h2>Let's practise!</h2></div>
+
+    <div class="exercise-block">
+      <div class="exercise-header"><span class="step-badge">Formation</span><h4>Identifier la bonne solution pour chaque « on »</h4></div>
+      <div class="exercise-body">
+        <div id="ex-solutions-formation"></div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="checkFormation('solutions')">Vérifier</button>
+          <button class="btn btn-ghost" onclick="resetFormation('solutions')">Recommencer</button>
+        </div>
+        <div class="score-block" id="score-solutions-formation"></div>
+      </div>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-header"><span class="step-badge">Application</span><h4>Traduire le « on » avec la bonne structure</h4></div>
+      <div class="exercise-body">
+        <div id="ex-solutions-appli"></div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="checkAppli('solutions')">Vérifier</button>
+          <button class="btn btn-ghost" onclick="resetAppli('solutions')">Recommencer</button>
+        </div>
+        <div class="score-block" id="score-solutions-appli"></div>
+      </div>
+    </div>
+
+    <div class="module-nav">
+      <button class="btn btn-ghost" onclick="showMod('principe',document.querySelectorAll('.module-tab')[0])">← Le principe</button>
+      <button class="btn btn-primary" onclick="showMod('choisir',document.querySelectorAll('.module-tab')[2])">Suivant : Comment choisir →</button>
+    </div>
+  </div>
+
+  <!-- ═══ MODULE 3 — COMMENT CHOISIR ═══════════════════════════ -->
+  <div id="mod-choisir" class="module-panel">
+    <div class="section-header">
+      <div class="eyebrow">Module 3 — La méthode</div>
+      <h2>Comment choisir — l'arbre de décision</h2>
+      <p>Face à un « on » à traduire, suit cette séquence de questions. La réponse s'impose d'elle-même.</p>
+    </div>
+
+    <div class="decision-tree">
+      <div class="dt-q">❶ Le « on » désigne-t-il un groupe qui inclut le locuteur (= nous) ?</div>
+      <div class="dt-branches">
+        <div class="dt-branch yes"><div class="dt-label">✅ Oui</div>→ <strong>WE</strong><em>On part demain. → We are leaving tomorrow.</em></div>
+        <div class="dt-branch no"><div class="dt-label">❌ Non → question suivante</div></div>
+      </div>
+    </div>
+
+    <div class="decision-tree">
+      <div class="dt-q">❷ Le « on » désigne-t-il une personne précise mais non nommée ?</div>
+      <div class="dt-branches">
+        <div class="dt-branch yes"><div class="dt-label">✅ Oui</div>→ <strong>SOMEONE / THEY</strong><em>On m'a volé mon sac. → Someone has stolen my bag.</em></div>
+        <div class="dt-branch no"><div class="dt-label">❌ Non → question suivante</div></div>
+      </div>
+    </div>
+
+    <div class="decision-tree">
+      <div class="dt-q">❸ Le « on » désigne-t-il les gens en général / tout le monde ?</div>
+      <div class="dt-branches">
+        <div class="dt-branch yes"><div class="dt-label">✅ Oui</div>→ <strong>PEOPLE / YOU / ONE</strong><em>On sait que c'est dangereux. → People know it's dangerous.</em></div>
+        <div class="dt-branch no"><div class="dt-label">❌ Non → question suivante</div></div>
+      </div>
+    </div>
+
+    <div class="decision-tree">
+      <div class="dt-q">❹ Le « on » est-il impersonnel — règle, constat, résultat, information ?</div>
+      <div class="dt-branches">
+        <div class="dt-branch yes"><div class="dt-label">✅ Oui</div>→ <strong>PASSIF / IT IS + pp</strong><em>On parle anglais. → English is spoken. / It is said that…</em></div>
+        <div class="dt-branch no"><div class="dt-label">❌ Aucune de ces cases → WE ou PEOPLE par défaut</div></div>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <span class="tip-icon">💡</span>
+      <div><strong>Les nuances entre PEOPLE / YOU / ONE :</strong><br>
+      <strong>PEOPLE</strong> = les gens (neutre, courant) → <em>People often say that…</em><br>
+      <strong>YOU</strong> = on / tu — impersonnel, proche de l'interlocuteur → <em>You can never know…</em><br>
+      <strong>ONE</strong> = on — très formel, registre écrit soutenu → <em>One cannot predict…</em><br><br>
+      Dans un essai CPGE, <strong>PEOPLE</strong> et <strong>ONE</strong> sont toujours les bons choix.</div>
+    </div>
+
+    <div class="warn-box">
+      <span class="tip-icon">⚠️</span>
+      <div><strong>Le passif est souvent la solution la plus élégante et la plus précise.</strong><br>
+      En anglais journalistique et académique, le passif remplace très naturellement le « on » impersonnel. Ne pas hésiter à l'utiliser — c'est une marque de maîtrise stylistique.<br>
+      <em>« On estime que 10 millions de personnes sont touchées. »</em><br>
+      → <em>It is estimated that 10 million people are affected.</em> ← préférable à "People estimate…"</div>
+    </div>
+
+    <h3 class="synth-title">📋 Nuances selon le registre</h3>
+    <table class="synth-table">
+      <tr><th>Registre</th><th>Solution</th><th>Exemple</th></tr>
+      <tr><td>Oral / informel</td><td><span class="ftag">WE</span></td><td><em>We're going. / We've decided.</em></td></tr>
+      <tr><td>Courant / neutre</td><td><span class="ftag">PEOPLE / SOMEONE</span></td><td><em>People say… / Someone told me…</em></td></tr>
+      <tr><td>Courant / proche</td><td><span class="ftag">YOU (impersonnel)</span></td><td><em>You can never know what will happen.</em></td></tr>
+      <tr><td>Formel / écrit soutenu</td><td><span class="ftag">ONE</span></td><td><em>One could argue that…</em></td></tr>
+      <tr><td>Journalistique / académique</td><td><span class="ftag">Passif / IT IS + pp</span></td><td><em>It is estimated that… / English is spoken…</em></td></tr>
+    </table>
+
+    <hr class="divider">
+    <div class="section-header"><div class="eyebrow">Exercices · Module 3</div><h2>Let's practise!</h2></div>
+
+    <div class="exercise-block">
+      <div class="exercise-header"><span class="step-badge">Formation</span><h4>Choisir la meilleure traduction selon le contexte</h4></div>
+      <div class="exercise-body">
+        <div id="ex-choisir-formation"></div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="checkFormation('choisir')">Vérifier</button>
+          <button class="btn btn-ghost" onclick="resetFormation('choisir')">Recommencer</button>
+        </div>
+        <div class="score-block" id="score-choisir-formation"></div>
+      </div>
+    </div>
+
+    <div class="module-nav">
+      <button class="btn btn-ghost" onclick="showMod('solutions',document.querySelectorAll('.module-tab')[1])">← Les 5 solutions</button>
+      <button class="btn btn-primary" onclick="showMod('pratique',document.querySelectorAll('.module-tab')[3])">Suivant : Pratique →</button>
+    </div>
+  </div>
+
+  <!-- ═══ MODULE 4 — PRATIQUE ══════════════════════════════════ -->
+  <div id="mod-pratique" class="module-panel">
+    <div class="section-header">
+      <div class="eyebrow">Module 4 — Let's practise!</div>
+      <h2>Traduire « on » sans filets</h2>
+      <p>Pour chaque phrase : identifier le « on », choisir la structure, traduire. Trois niveaux de difficulté.</p>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-header"><span class="step-badge">Application</span><h4>Situation donnée — traduire avec la bonne structure</h4></div>
+      <div class="exercise-body">
+        <div id="ex-prat-appli"></div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="checkAppli('prat')">Vérifier</button>
+          <button class="btn btn-ghost" onclick="resetAppli('prat')">Recommencer</button>
+        </div>
+        <div class="score-block" id="score-prat-appli"></div>
+      </div>
+    </div>
+
+    <div class="exercise-block">
+      <div class="exercise-header"><span class="step-badge">Thème grammatical</span><h4>Traduire sans aide — toutes structures mélangées</h4></div>
+      <div class="exercise-body">
+        <div id="ex-prat-theme"></div>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="revealTheme('prat')">Voir les corrections</button>
+          <button class="btn btn-ghost" onclick="resetTheme('prat')">Recommencer</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="module-nav">
+      <button class="btn btn-ghost" onclick="showMod('choisir',document.querySelectorAll('.module-tab')[2])">← Comment choisir</button>
+      <span></span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const DATA = {
+  principe: {
+    formation: [
+      {q:"« On y va ! » — le « on » désigne ici :",opts:["Quelqu'un de précis","Nous (un groupe incluant le locuteur)","Les gens en général","Personne en particulier — impersonnel"],ans:1},
+      {q:"« On m'a volé mon sac. » — le « on » désigne :",opts:["Nous","Les gens en général","Une personne précise mais non nommée","Impersonnel"],ans:2},
+      {q:"« On sait que le tabac est nocif. » — le « on » désigne :",opts:["Nous","Quelqu'un","Les gens en général / tout le monde","Impersonnel"],ans:2},
+      {q:"« On parle anglais ici. » — le meilleur type de traduction :",opts:["WE","SOMEONE","PEOPLE / YOU","Passif / IT IS"],ans:3},
+      {q:"« On dit que cette maison est hantée. » — le « on » désigne :",opts:["Nous","Quelqu'un de précis","Les gens / on en général","Impersonnel — règle ou constat"],ans:2},
+      {q:"« On lui a ordonné de partir. » — le « on » désigne :",opts:["Nous","Une autorité ou personne non nommée","Les gens en général","Impersonnel"],ans:1},
+      {q:"Quelle est la bonne méthode avant de traduire « on » ?",opts:["Toujours utiliser PEOPLE","Identifier ce que 'on' désigne dans le contexte","Toujours utiliser le passif","Utiliser ONE dans tous les cas"],ans:1},
+      {q:"« On estime que 10 millions de personnes sont concernées. » — traduction optimale :",opts:["We estimate that 10 million people are concerned.","People estimate…","It is estimated that 10 million people are affected.","Someone estimates…"],ans:2},
+    ]
+  },
+  solutions: {
+    formation: [
+      {q:"« On part demain. » (= nous) → traduction ?",opts:["Someone is leaving tomorrow.","We are leaving tomorrow.","People leave tomorrow.","One leaves tomorrow."],ans:1},
+      {q:"« On m'a dit d'attendre. » (= quelqu'un) → traduction ?",opts:["We told me to wait.","People told me to wait.","Someone told me to wait.","It is told to wait."],ans:2},
+      {q:"« On ne peut pas tout prévoir. » (= les gens, registre soutenu) → traduction ?",opts:["We cannot predict everything.","Someone cannot predict everything.","One cannot predict everything.","It cannot be predicted everything."],ans:2},
+      {q:"« On parle français ici. » (= impersonnel) → traduction ?",opts:["We speak French here.","People speak French here.","French is spoken here.","Someone speaks French here."],ans:2},
+      {q:"« On pense que l'économie va se redresser. » (= formule journalistique) → traduction ?",opts:["We think the economy will recover.","People think the economy will recover.","It is thought that the economy will recover.","Someone thinks the economy will recover."],ans:2},
+      {q:"ONE s'utilise surtout dans quel registre ?",opts:["Oral familier","Courant / neutre","Formel / écrit soutenu","Journalistique uniquement"],ans:2},
+      {q:"« On nous a demandé de quitter la salle. » → traduction ?",opts:["We asked us to leave the room.","They asked us to leave the room.","People asked us to leave the room.","One asked us to leave the room."],ans:1},
+      {q:"Laquelle est la meilleure traduction de « On dit que la situation s'améliore » dans un essai ?",opts:["We say the situation is improving.","People say the situation is improving.","It is said that the situation is improving.","Someone says the situation is improving."],ans:2},
+    ],
+    appli: [
+      {fr:"On a décidé de reporter la réunion. [on = nous]",hint:"WE + have decided",ans:"We have decided to postpone the meeting.",accept:["we have decided","we've decided"]},
+      {fr:"On m'a volé mon téléphone. [on = quelqu'un]",hint:"SOMEONE + has stolen",ans:"Someone has stolen my phone.",accept:["someone has stolen"]},
+      {fr:"On interdit de fumer dans les lieux publics. [impersonnel]",hint:"Passif : Smoking is forbidden",ans:"Smoking is forbidden / banned in public places.",accept:["is forbidden","is banned","is not allowed"]},
+      {fr:"On dit souvent que l'argent ne fait pas le bonheur. [les gens]",hint:"PEOPLE often say / It is often said",ans:"People often say that money cannot buy happiness.",accept:["people often say","it is often said"]},
+      {fr:"On estime que le changement climatique coûte des milliards chaque année. [formule journalistique]",hint:"IT IS estimated that",ans:"It is estimated that climate change costs billions every year.",accept:["it is estimated"]},
+      {fr:"On pourrait arguer que cette politique a échoué. [registre soutenu]",hint:"ONE could argue that",ans:"One could argue that this policy has failed.",accept:["one could argue"]},
+      {fr:"On les a vus entrer dans le bâtiment. [quelqu'un les a vus]",hint:"THEY were seen / someone saw them → passif",ans:"They were seen entering the building.",accept:["were seen","someone saw them"]},
+      {fr:"On s'attend à ce que la situation s'améliore. [impersonnel]",hint:"IT IS expected that",ans:"It is expected that the situation will improve.",accept:["it is expected"]},
+    ]
+  },
+  choisir: {
+    formation: [
+      {q:"Dans un essai CPGE formel, quelle est la meilleure traduction de « On peut dire que » ?",opts:["We can say that","You can say that","One can say that / It can be said that","Someone can say that"],ans:2},
+      {q:"« On a réparé la chaudière. » (on = des techniciens) → traduction ?",opts:["We repaired the boiler.","They repaired the boiler.","The boiler was repaired. / Someone repaired the boiler.","People repaired the boiler."],ans:2},
+      {q:"Dans quel cas PEOPLE est-il la meilleure option ?",opts:["Quand on = nous","Quand on = les gens en général, registre neutre","Quand on = impersonnel / passif","Quand on = registre très formel"],ans:1},
+      {q:"« On a interdit l'utilisation des pesticides. » → meilleure traduction ?",opts:["We banned pesticides.","Someone banned pesticides.","The use of pesticides has been banned.","People banned pesticides."],ans:2},
+      {q:"« On ne sait jamais. » (= you never know / impersonnel) → traduction ?",opts:["We never know.","Someone never knows.","You never know. / One never knows.","People never know."],ans:2},
+      {q:"Dans quel contexte le passif est-il PRÉFÉRABLE à PEOPLE / WE ?",opts:["À l'oral informel","Quand on veut mettre en avant le résultat ou qu'on ne sait pas qui a fait l'action","Quand on = nous","Quand on = quelqu'un de précis"],ans:1},
+      {q:"« On cherche à comprendre les causes de cette crise. » (contexte académique) → traduction ?",opts:["Someone is trying to understand the causes.","We are seeking to understand the causes.","People try to understand the causes.","The causes of this crisis are being sought."],ans:1},
+      {q:"Laquelle est INCORRECTE ?",opts:["English is spoken here.","It is believed that climate change is real.","On says that it is difficult.","People tend to underestimate the risks."],ans:2},
+    ]
+  },
+  prat: {
+    appli: [
+      {fr:"On pense généralement que la mondialisation crée des inégalités. [essai]",hint:"PEOPLE generally think / It is generally thought",ans:"People generally think that globalisation creates inequalities. / It is generally thought that globalisation creates inequalities.",accept:["people generally think","it is generally thought","it is widely thought"]},
+      {fr:"On a retrouvé le portefeuille dans la rue. [quelqu'un]",hint:"SOMEONE found / The wallet was found",ans:"Someone found the wallet in the street. / The wallet was found in the street.",accept:["someone found","wallet was found"]},
+      {fr:"Ici, on travaille dur. [nous]",hint:"WE work hard here",ans:"Here, we work hard.",accept:["we work hard"]},
+      {fr:"On sait que les inégalités sociales sont un problème majeur. [general]",hint:"It is known that / People know that",ans:"It is known that social inequalities are a major problem. / People know that social inequalities are a major problem.",accept:["it is known","people know"]},
+      {fr:"On nous a informés du changement de programme. [quelqu'un, autorité]",hint:"THEY informed us / We were informed",ans:"They informed us of the change. / We were informed of the change in programme.",accept:["they informed","we were informed"]},
+      {fr:"On ne peut pas négliger les effets de la désinformation. [registre soutenu d'essai]",hint:"ONE cannot / The effects cannot be neglected",ans:"One cannot neglect the effects of disinformation. / The effects of disinformation cannot be neglected.",accept:["one cannot","cannot be neglected"]},
+    ],
+    theme: [
+      {fr:"On dit souvent que le numérique a transformé le monde du travail.",ans:"People often say that / It is often said that digital technology has transformed the world of work."},
+      {fr:"On estime que plus d'un milliard de personnes vivent dans la pauvreté.",ans:"It is estimated that more than one billion people live in poverty."},
+      {fr:"On leur a demandé de présenter leurs résultats lors de la conférence.",ans:"They were asked to present their results at the conference."},
+      {fr:"On parle beaucoup des dangers de l'intelligence artificielle en ce moment.",ans:"People are talking a lot about / Much is being said about the dangers of artificial intelligence at the moment."},
+      {fr:"On ne peut pas ignorer les conséquences de ce choix politique.",ans:"One cannot ignore the consequences of this political choice. / The consequences of this political choice cannot be ignored."},
+      {fr:"On a finalement décidé de maintenir le couvre-feu.",ans:"They / The authorities have finally decided to maintain the curfew."},
+      {fr:"On s'attend à ce que le taux de chômage baisse l'année prochaine.",ans:"It is expected that the unemployment rate will fall next year."},
+      {fr:"On pourrait dire que cette réforme est un pas dans la bonne direction.",ans:"One could say / It could be said that this reform is a step in the right direction."},
+    ]
+  }
+};
+
+function showMod(mod,triggerEl){
+  document.querySelectorAll('.module-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.module-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  document.getElementById('mod-'+mod).classList.add('active');
+  if(triggerEl){
+    if(triggerEl.classList.contains('module-tab')) triggerEl.classList.add('active');
+    else{const idx=['principe','solutions','choisir','pratique'].indexOf(mod);document.querySelectorAll('.module-tab')[idx].classList.add('active');triggerEl.classList.add('active')}
+  }
+  return false;
+}
+
+function renderFormation(mod){
+  const c=document.getElementById('ex-'+mod+'-formation');
+  if(!c||c.dataset.rendered) return; c.dataset.rendered='1';
+  c.innerHTML=DATA[mod].formation.map((item,i)=>`
+    <div class="quiz-item"><div class="q-num">Question ${i+1}</div><div class="q-text">${item.q}</div>
+    <div class="mcq-options">${item.opts.map((o,j)=>`<label class="mcq-opt" data-q="${i}" data-opt="${j}" onclick="selectMcq(this)"><span>${o}</span></label>`).join('')}</div>
+    <div class="feedback" id="fb-${mod}-formation-${i}"></div></div>`).join('');
+}
+
+function renderAppli(mod){
+  const c=document.getElementById('ex-'+mod+'-appli');
+  if(!c||c.dataset.rendered) return; c.dataset.rendered='1';
+  const key=mod==='prat'?'prat':'solutions';
+  c.innerHTML=DATA[key].appli.map((item,i)=>`
+    <div class="quiz-item"><div class="q-num">Phrase ${i+1}</div>
+    <div class="q-text">${item.fr}</div>
+    <div class="q-hint">💭 ${item.hint}</div>
+    <input class="blank-input" id="appli-${mod}-${i}" placeholder="ta traduction…" autocomplete="off" spellcheck="false" style="min-width:300px">
+    <div class="feedback" id="fb-${mod}-appli-${i}"></div></div>`).join('');
+}
+
+function renderTheme(mod){
+  const c=document.getElementById('ex-'+mod+'-theme');
+  if(!c||c.dataset.rendered) return; c.dataset.rendered='1';
+  c.innerHTML=DATA[mod].theme.map((item,i)=>`
+    <div class="quiz-item"><div class="q-num">Phrase ${i+1}</div>
+    <div class="q-text" style="font-style:italic;color:var(--ink2)">${item.fr}</div>
+    <textarea class="theme-input" id="theme-${mod}-${i}" placeholder="Ta traduction…" rows="2"></textarea>
+    <div class="feedback" id="fb-${mod}-theme-${i}"></div></div>`).join('');
+}
+
+function selectMcq(el){
+  document.querySelectorAll(`[data-q="${el.dataset.q}"]`).forEach(o=>o.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function checkFormation(mod){
+  const items=DATA[mod].formation; let correct=0;
+  items.forEach((item,i)=>{
+    const opts=document.querySelectorAll(`[data-q="${i}"]`);
+    const fb=document.getElementById('fb-'+mod+'-formation-'+i);
+    let chosen=null; opts.forEach(o=>{if(o.classList.contains('selected')) chosen=parseInt(o.dataset.opt)});
+    opts.forEach(o=>o.classList.remove('correct','incorrect'));
+    if(chosen===null){fb.className='feedback show ko';fb.innerHTML='Sélectionne une réponse.';return}
+    if(chosen===item.ans){opts[chosen].classList.add('correct');fb.className='feedback show ok';fb.innerHTML='✓ Correct !';correct++}
+    else{opts[chosen].classList.add('incorrect');opts[item.ans].classList.add('correct');fb.className='feedback show ko';fb.innerHTML=`✗ Réponse correcte : <span class="al">${item.opts[item.ans]}</span>`}
+  });
+  showScore('score-'+mod+'-formation',correct,items.length); updateProgress();
+}
+
+function checkAppli(mod){
+  const key=mod==='prat'?'prat':'solutions';
+  const items=DATA[key].appli; let correct=0;
+  items.forEach((item,i)=>{
+    const input=document.getElementById('appli-'+mod+'-'+i);
+    const fb=document.getElementById('fb-'+mod+'-appli-'+i);
+    const val=input.value.trim().toLowerCase().replace(/['']/g,"'");
+    const ok=item.accept.some(a=>val.includes(a.toLowerCase().replace(/['']/g,"'")));
+    if(ok){input.className='blank-input correct';fb.className='feedback show ok';fb.innerHTML='✓ Correct !';correct++}
+    else{input.className='blank-input incorrect';fb.className='feedback show ko';fb.innerHTML=`✗ Réponse attendue : <span class="al">${item.ans}</span>`}
+  });
+  showScore('score-'+mod+'-appli',correct,items.length); updateProgress();
+}
+
+function revealTheme(mod){
+  DATA[mod].theme.forEach((item,i)=>{
+    const fb=document.getElementById('fb-'+mod+'-theme-'+i);
+    fb.className='feedback show ok';
+    fb.innerHTML=`<span class="al">Correction :</span> ${item.ans}`;
+  });
+}
+
+function resetFormation(mod){const c=document.getElementById('ex-'+mod+'-formation');c.dataset.rendered='';renderFormation(mod);document.getElementById('score-'+mod+'-formation').className='score-block'}
+function resetAppli(mod){const c=document.getElementById('ex-'+mod+'-appli');c.dataset.rendered='';renderAppli(mod);document.getElementById('score-'+mod+'-appli').className='score-block'}
+function resetTheme(mod){const c=document.getElementById('ex-'+mod+'-theme');c.dataset.rendered='';renderTheme(mod)}
+
+function showScore(id,correct,total){
+  const el=document.getElementById(id);
+  const pct=Math.round(correct/total*100);
+  const msg=pct>=80?'🎉 Excellent ! Continue comme ça.':pct>=60?'👍 Pas mal ! Revois les erreurs.':'💪 Relis le cours et recommence.';
+  el.className='score-block show';
+  el.innerHTML=`<div class="score-number">${correct}/${total}</div><div class="score-label">${pct}% de bonnes réponses</div><div class="score-msg">${msg}</div>`;
+}
+
+function updateProgress(){
+  const ok=document.querySelectorAll('.feedback.ok').length;
+  const total=8+8+8+8+6+8;
+  const pct=Math.min(100,Math.round(ok/total*100));
+  document.getElementById('globalProgress').style.width=pct+'%';
+  document.getElementById('progressLabel').textContent=pct+'%';
+}
+
+window.onload=function(){
+  ['principe','solutions','choisir'].forEach(m=>renderFormation(m));
+  renderAppli('solutions'); renderAppli('prat'); renderTheme('prat');
+};
+</script>
+</body>
+</html>
